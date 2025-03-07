@@ -1,1 +1,1 @@
-Copyright (c) 2025, Mythical Studios
+Copyright (c) 2025, Mythical Studios - Mythics Law V2
